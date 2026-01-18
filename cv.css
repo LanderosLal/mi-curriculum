@@ -1,0 +1,134 @@
+/* Reset básico */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f5f5f5; /* Fondo gris muy suave para la web */
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    color: #333;
+    line-height: 1.5;
+    margin: 0;
+    padding: 20px;
+}
+
+/* Contenedor principal (La hoja) */
+.hoja-cv {
+    max-width: 800px;
+    background-color: #fff;
+    margin: 0 auto;
+    padding: 50px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+/* Encabezado */
+.encabezado {
+    text-align: left;
+    margin-bottom: 40px;
+    border-bottom: 2px solid #000;
+    padding-bottom: 20px;
+}
+
+h1 {
+    margin: 0 0 10px 0;
+    font-size: 28px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #000;
+}
+
+.contacto {
+    font-size: 14px;
+    color: #666;
+}
+
+/* Títulos de sección */
+h2 {
+    font-size: 16px;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 5px;
+    margin-top: 30px;
+    margin-bottom: 20px;
+    color: #000;
+}
+
+/* Estilos de Experiencia */
+.trabajo {
+    margin-bottom: 25px;
+}
+
+.titulo-trabajo {
+    font-size: 16px;
+    margin-bottom: 2px;
+}
+
+.puesto {
+    font-weight: bold;
+    color: #000;
+}
+
+.empresa {
+    font-weight: normal;
+    color: #444;
+}
+
+.fecha {
+    font-size: 13px;
+    color: #777;
+    margin-bottom: 8px;
+    font-style: italic;
+}
+
+.lista-tareas {
+    margin: 0;
+    padding-left: 18px;
+    font-size: 14px;
+    color: #444;
+}
+
+.lista-tareas li {
+    margin-bottom: 5px;
+}
+
+/* Estilos Educación */
+.item-educacion {
+    margin-bottom: 15px;
+}
+
+.escuela {
+    font-weight: bold;
+    font-size: 15px;
+}
+
+.carrera {
+    font-size: 14px;
+    color: #555;
+}
+
+/* Estilos Certificados */
+.certificado {
+    margin-bottom: 15px;
+}
+
+.nombre-cert {
+    font-weight: bold;
+    font-size: 15px;
+    color: #222;
+}
+
+.desc-cert {
+    font-size: 14px;
+    color: #555;
+}
+
+/* Lista simple para aptitudes */
+.lista-simple {
+    padding-left: 18px;
+    font-size: 14px;
+}
+
+.lista-simple li {
+    margin-bottom: 5px;
+}
